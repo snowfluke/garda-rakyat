@@ -68,6 +68,12 @@ bun run preview
 bun run lint
 ```
 
+## Deployment
+
+Setiap push ke branch `main` otomatis di-build dan di-deploy ke **GitHub Pages** lewat workflow di `.github/workflows/deploy.yml`. Situs live bisa diakses di [snowfluke.github.io/garda-rakyat](https://snowfluke.github.io/garda-rakyat).
+
+Untuk deploy pertama kali, aktifkan GitHub Pages di repo settings dengan source **GitHub Actions**.
+
 ## Custom Theme
 
 Theme Tailwind didefinisikan di `src/index.css` menggunakan directive `@theme`:
